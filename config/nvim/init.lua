@@ -591,6 +591,26 @@ require("lazy").setup({
     end,
   },
   {
+    "z3sh3/rikuesto",
+    ft = { "http", "rest" },
+    init = function()
+      -- Neovim maps *.http already; *.rest needs this so ft-loading triggers.
+      vim.filetype.add({ extension = { rest = "http" } })
+    end,
+    opts = {
+      -- The plugin ships with no default keymaps; bind only these three.
+      keymaps = {
+        rr = "<Space>r", -- run the request under the cursor
+        rc = "<Space>c", -- copy the request as a curl command
+        re = "<Space>e", -- pick an environment profile
+      },
+      -- <C-c> cancels the in-flight request (temporary mapping while it runs).
+      -- Set `cancel_key = false` to disable it.
+      cancel_key = "<C-c>",
+      -- log = { level = "debug" }, -- verbose logging while testing
+    },
+  },
+  {
     'numToStr/Navigator.nvim',
     config = true,
     keys = {

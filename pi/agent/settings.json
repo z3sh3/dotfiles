@@ -5,7 +5,7 @@
   "defaultModel": "deepseek-flash",
   "hideThinkingBlock": true,
   "defaultThinkingLevel": "high",
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.7.0",
   "theme": "dark",
   "quietStartup": true,
   "packages": [
