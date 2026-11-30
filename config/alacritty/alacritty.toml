@@ -52,8 +52,9 @@ builtin_box_drawing = true
 # size = 11
 # normal.family = "NotoSansM NF"
 # size = 11.5
-normal.family = "SauceCodePro"
-size = 11.5
+# normal.family = "SauceCodePro"
+size = 11
+normal.family = "Helix"
 
 # [font.offset]
 # y = 0
